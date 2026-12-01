@@ -1,6 +1,7 @@
 name: Docker Build and Push
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -16,6 +17,7 @@ env:
 
 jobs:
   serving-smoke:
+    if: ${{ !(github.event_name == 'push' && github.event.created && startsWith(github.ref, 'refs/heads/')) }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
