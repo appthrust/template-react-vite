@@ -7,7 +7,7 @@ COPY src ./src
 RUN npm run build
 
 FROM alpine:3.23.6@sha256:85fe1e81d6758c208f3e1eed4338a1997e19d4be002d4dd32d3100c9a8c010a0 AS runtime
-RUN apk add --no-cache nginx=1.28.3-r7
+RUN apk add --no-cache nginx=1.28.3-r10
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY --from=build /app/dist /usr/share/nginx/html
 USER nginx
