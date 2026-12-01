@@ -33,7 +33,7 @@ local `template-react-vite:serving-test` image for metadata inspection.
 Use `npm ci`, then `npm run dev` for development or `npm run build` followed by
 `npm run preview` for loopback-only local preview. Preview is not a production server.
 Dependencies and the lockfile are pinned. Build inputs use Node 22.23.3 and Alpine
-3.23.6 images pinned by digest, with Alpine nginx 1.28.3-r7.
+3.23.6 images pinned by digest, with Alpine nginx 1.28.3-r10.
 
 Vite public configuration is compiled at build time: only intentionally public
 values belong in `VITE_*`. Never expose database credentials there. AppThrust's
